@@ -1,13 +1,13 @@
 {
   "rate": {
-    "value": 1380.05,
-    "date": "2026-12-01",
-    "fetchedAt": "2026-12-02T14:27:05.251Z"
+    "value": 1384.06,
+    "date": "2026-12-03",
+    "fetchedAt": "2026-12-03T18:49:41.660Z"
   },
   "population": {
     "value": 237527782,
     "year": "2025",
-    "fetchedAt": "2026-12-02T14:27:05.410Z"
+    "fetchedAt": "2026-12-03T18:49:41.799Z"
   },
   "worldbank": {
     "P176935": {
@@ -29,9 +29,9 @@
       "lastRepayment": "2051-07-15",
       "sourcePage": "https://financesone.worldbank.org/ida-statement-of-credits-grants-and-guarantees-historical-data/DS00976",
       "projectPage": "https://projects.worldbank.org/en/projects-operations/project-detail/P176935",
-      "fetchedAt": "2026-12-02T14:27:06.004Z"
+      "fetchedAt": "2026-12-03T18:49:42.426Z"
     }
   },
   "errors": {},
-  "lastRun": "2026-12-02T14:27:06.004Z"
+  "lastRun": "2026-12-03T18:49:42.426Z"
 }
