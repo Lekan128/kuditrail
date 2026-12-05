@@ -2,36 +2,36 @@
   "rate": {
     "value": 1385.07,
     "date": "2026-12-04",
-    "fetchedAt": "2026-12-04T23:55:29.582Z"
+    "fetchedAt": "2026-12-05T23:15:18.799Z"
   },
   "population": {
     "value": 237527782,
     "year": "2025",
-    "fetchedAt": "2026-12-04T23:55:29.752Z"
+    "fetchedAt": "2026-12-05T23:15:28.618Z"
   },
   "worldbank": {
     "P176935": {
       "projectId": "P176935",
-      "asOf": "2026-10-31",
+      "asOf": "2026-11-30",
       "credits": [
         "IDA70190"
       ],
       "status": "Disbursing",
       "original": 800000000,
-      "disbursed": 744610903.69,
-      "undisbursed": 13819598.1,
+      "disbursed": 747407380.53,
+      "undisbursed": 10872639.42,
       "cancelled": 0,
       "repaid": 0,
-      "owed": 752806343.9,
+      "owed": 747166395.58,
       "closingDate": "2027-06-30",
-      "lastDisbursement": "2026-09-21",
+      "lastDisbursement": "2026-11-24",
       "firstRepayment": "2027-01-15",
       "lastRepayment": "2051-07-15",
       "sourcePage": "https://financesone.worldbank.org/ida-statement-of-credits-grants-and-guarantees-historical-data/DS00976",
       "projectPage": "https://projects.worldbank.org/en/projects-operations/project-detail/P176935",
-      "fetchedAt": "2026-12-04T23:55:30.443Z"
+      "fetchedAt": "2026-12-05T23:15:29.179Z"
     }
   },
   "errors": {},
-  "lastRun": "2026-12-04T23:55:30.443Z"
+  "lastRun": "2026-12-05T23:15:29.179Z"
 }
